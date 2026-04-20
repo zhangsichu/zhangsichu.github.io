@@ -34,7 +34,11 @@ image:
 
 ![会场实况](/assets/attachments/2016/08/26_114055_919720111379.jpg)
 
-![会场实况](/assets/attachments/2016/08/26_112808_1694wei54602.jpg)
+![会场实况](/assets/attachments/2016/08/26_083126_5a63img99935.jpg)
+
+![会场实况](/assets/attachments/2016/08/26_083142_c5cdimg01375.jpg)
+
+![会场实况](/assets/attachments/2016/08/26_083138_62b6img01198.jpg)
 
 [**PPT**](/assets/attachments/2016/08/26_091247_bf510toapp02.pdf){:target="_blank"}
 
