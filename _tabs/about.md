@@ -21,7 +21,7 @@ Beyond delivery, I contribute to the wider community as the author of thought le
 
 ## Core Competencies
 
-* **Enterprise Architecture & Microservices** (Java, Spring Boot, .Net Core, Asp.Net MVC, API Gateway, Event-Driven Design)
+* **Enterprise Architecture & Microservices** (Java, Spring Boot, .Net Core, Asp.Net MVC, API Platform, Event-Driven Design)
 * **Cloud & DevOps** (AWS, Azure, Kubernetes, Docker, Terraform, Jenkins, GitHub Actions)
 * **Generative AI Enablement** (GitHub Copilot, Cursor, AI tool enablement; Haiven deployment; Metrics-driven Impact)
 * **Engineering Metrics & Performance** (4K Metrics, Delivery Metrics)
