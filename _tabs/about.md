@@ -35,7 +35,7 @@ Beyond delivery, I contribute to the wider community as the author of thought le
 ## Education & Certifications
 
 * **B.Sc. in Computer Science**, XiDian University, Xi’an (2005)
-* **Microsoft Azure Solutions Architect Expert** (2019–2025)
+* **[Microsoft Azure Solutions Architect Expert](https://learn.microsoft.com/api/credentials/share/en-us/SichuZhang/71F711B121ACFD99?sharingId=EADA3A54498EB0F7){:target="_blank"}** (2019–2027)
 * **Microsoft Certified Solutions Developer (MCSD)** (2007)
 
 ---
